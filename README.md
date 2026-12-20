@@ -2,6 +2,10 @@
 
 ## 下载
 
+- **核爆改造增量补丁包 v1.0（38.8MB）**：https://github.com/missbatli-lgtm/NDIV-build/releases/download/nuke-patch-v1.0/NDIV_NukeMod_Patch_v1.0.zip
+- **单文件完整包（4.38 GB）**：https://c.wss.ink/f/qx4pc84vxy6
+- **操作说明**：https://c.wss.ink/f/qx6p0fa2bsi
+
 - **单文件完整包（4.38 GB）**：https://c.wss.ink/f/qx4pc84vxy6
 - **操作说明**：https://c.wss.ink/f/qx6p0fa2bsi
 
