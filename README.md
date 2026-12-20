@@ -3,7 +3,7 @@
 ## 下载
 
 - **单文件完整包（4.38 GB）**：https://c.wss.ink/f/qx4pc84vxy6
-- **操作说明**：https://c.wss.ink/f/tqb4tc0bsi4
+- **操作说明**：https://c.wss.ink/f/qx6p0fa2bsi
 
 > 说明：GitHub Release 单文件上限 2 GiB，放不下 4.38 GB 的单文件包，因此大文件放在文叔叔（游客免登录、单文件直链）；本仓库保留操作说明和入口。
 > 文叔叔为临时分享，若链接过期需重新上传。
