@@ -1,18 +1,25 @@
-# NDIV 1~9 号机改造版（完整补丁包 v1.4）
+# NDIV 1~11 号机改造版（完整补丁包 v1.5）
 
 ## 下载与安装
 
-- **最新完整包 v1.4（133 MB，首次安装/升级统一用这一个包）**：https://github.com/ndiv-mod-4k7x2/NDIV-build/releases/download/nuke-patch-v1.4/NDIV_NukeMod_Patch_v1.4.zip
-- **Release 页面**：https://github.com/ndiv-mod-4k7x2/NDIV-build/releases/tag/nuke-patch-v1.4
+- **最新完整包 v1.5（160 MB，首次安装/升级统一用这一个包）**：https://github.com/ndiv-mod-4k7x2/NDIV-build/releases/download/nuke-patch-v1.5/NDIV_NukeMod_Patch_v1.5.zip
+- **Release 页面**：https://github.com/ndiv-mod-4k7x2/NDIV-build/releases/tag/nuke-patch-v1.5
 - **完整操作说明**：[NDIV_操作说明.md](NDIV_操作说明.md)
 
 安装步骤（不再需要先装 v1.3 或增量包）：
 
 1. 确认游戏目录包含同版本**原版** `NDIV.exe` 与 `NDIV.pck`（或已有之前安装留下的 `NDIV.pck.vanilla_backup`），磁盘剩余至少 6GB；如果之前装过其他改包且没有原版备份，请先还原原版 `NDIV.pck`。
-2. 下载并完整解压 `NDIV_NukeMod_Patch_v1.4.zip` 到任意目录（不要直接在压缩包里双击运行）。
+2. 下载并完整解压 `NDIV_NukeMod_Patch_v1.5.zip` 到任意目录（不要直接在压缩包里双击运行）。
 3. 双击 `安装补丁.bat`，按提示选择游戏目录（或放到游戏目录旁自动识别），等待约 2~4 分钟。
 4. 看到「补丁安装成功！」后运行 `NDIV.exe` 即可。
 5. 安装器会备份原版为 `NDIV.pck.vanilla_backup`，把全部机体模型、火箭贴图与最新《操作说明.md》复制到游戏目录。
+
+## v1.5 新增内容
+
+- **10 号机 基洛夫飞艇**：重型空中要塞（悬浮飞行约 100km/h）；左键基洛夫机枪（必杀地面单位）；机腹 4 门解耦激光自动炮；右键单击手动 10 发飞弹齐射；完全免疫光线级与伤害。
+- **11 号机 AH-64 阿帕奇**：武装直升机（悬浮飞行约 220km/h）；左键链炮（必杀地面单位）；机腹 4 门解耦激光自动炮；右键单击手动 10 发火箭/飞弹齐射；完全免疫光线级与伤害。
+- **小键盘 `+` / `-` 循环切换**：`+` 下一台、`-` 上一台，按 1 → … → 9（VF-1）→ 10（基洛夫）→ 11（阿帕奇）→ 1 循环；原有小键盘 1~9 直接选机保留。
+- 新增模型 `kirov_airship.glb`、`apache_ah64.glb`，随安装脚本自动复制到游戏目录。
 
 ## v1.4 主要内容
 
