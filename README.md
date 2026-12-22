@@ -1,21 +1,18 @@
-# NDIV 1~9 号机改造版（增量补丁 v1.4）
+# NDIV 1~9 号机改造版（完整补丁包 v1.4）
 
 ## 下载与安装
 
-- **最新增量升级包 v1.4（19.5 MB，需先装 v1.3 完整包）**：https://github.com/ndiv-mod-4k7x2/NDIV-build/releases/download/nuke-patch-v1.4/NDIV_NukeMod_Patch_v1.4_incremental.zip
-- **v1.4 Release 页面**：https://github.com/ndiv-mod-4k7x2/NDIV-build/releases/tag/nuke-patch-v1.4
-- **v1.3 完整包（首次安装必需，116 MB）**：https://github.com/ndiv-mod-4k7x2/NDIV-build/releases/download/nuke-patch-v1.3/NDIV_NukeMod_Patch_v1.3.zip
+- **最新完整包 v1.4（133 MB，首次安装/升级统一用这一个包）**：https://github.com/ndiv-mod-4k7x2/NDIV-build/releases/download/nuke-patch-v1.4/NDIV_NukeMod_Patch_v1.4.zip
+- **Release 页面**：https://github.com/ndiv-mod-4k7x2/NDIV-build/releases/tag/nuke-patch-v1.4
 - **完整操作说明**：[NDIV_操作说明.md](NDIV_操作说明.md)
 
-安装步骤：
+安装步骤（不再需要先装 v1.3 或增量包）：
 
-1. 首次使用：下载并解压 `NDIV_NukeMod_Patch_v1.3.zip` 得到 `NDIV_NukeMod_Patch` 文件夹（内含 `tools\gdre_tools.exe`）。
-2. 升级到 v1.4：把 `NDIV_NukeMod_Patch_v1.4_incremental.zip` 解压到同一个 `NDIV_NukeMod_Patch` 文件夹，覆盖同名文件。
-3. 确认游戏目录包含同版本原版 `NDIV.exe` 与 `NDIV.pck`（已装过补丁则保留 `NDIV.pck.vanilla_backup` 即可），磁盘剩余至少 6GB。
-4. 双击 `安装补丁.bat`，等待约 2~4 分钟，看到「补丁安装成功！」后运行 `NDIV.exe`。
-5. 安装器会自动备份原版为 `NDIV.pck.vanilla_backup`，复制全部机体模型、火箭贴图，并把最新《操作说明.md》复制到游戏目录。
-
-> 增量包不含 91MB 打补丁工具 `gdre_tools.exe`，必须解压到已解压的 v1.3 补丁文件夹内使用；如果没保留 v1.3 文件夹，请先下载 v1.3 完整包。
+1. 确认游戏目录包含同版本**原版** `NDIV.exe` 与 `NDIV.pck`（或已有之前安装留下的 `NDIV.pck.vanilla_backup`），磁盘剩余至少 6GB；如果之前装过其他改包且没有原版备份，请先还原原版 `NDIV.pck`。
+2. 下载并完整解压 `NDIV_NukeMod_Patch_v1.4.zip` 到任意目录（不要直接在压缩包里双击运行）。
+3. 双击 `安装补丁.bat`，按提示选择游戏目录（或放到游戏目录旁自动识别），等待约 2~4 分钟。
+4. 看到「补丁安装成功！」后运行 `NDIV.exe` 即可。
+5. 安装器会备份原版为 `NDIV.pck.vanilla_backup`，把全部机体模型、火箭贴图与最新《操作说明.md》复制到游戏目录。
 
 ## v1.4 主要内容
 
